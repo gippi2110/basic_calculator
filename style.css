@@ -1,0 +1,83 @@
+/* Basic body styling to center the calculator */
+body {
+    min-height: 100vh;
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+}
+
+/* Main container for the calculator */
+.calculator-container {
+    width: 100%;
+    max-width: 380px;
+    background-color: #2c3e50;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    padding: 25px;
+    overflow: hidden;
+}
+
+/* Styling for the display screen */
+.calculator-screen {
+    background-color: #ecf0f1;
+    color: #2c3e50;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    text-align: right;
+    font-size: 3.5rem;
+    font-weight: 300;
+    overflow-x: auto; /* Allows scrolling if number is too long */
+    white-space: nowrap;
+}
+
+/* Grid layout for the calculator keys */
+.calculator-keys {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 15px;
+}
+
+/* General styling for all keys */
+.key {
+    background-color: #34495e;
+    color: #ecf0f1;
+    border: none;
+    border-radius: 10px;
+    padding: 20px;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+/* Hover effect for keys */
+.key:hover {
+    background-color: #4a627a;
+    transform: scale(1.05);
+}
+
+/* Make the '0' key span two columns */
+.key-zero {
+    grid-column: span 2;
+}
+
+/* Styling for operator keys (+, -, *, /) */
+.key-operator {
+    background-color: #95a5a6;
+    color: #2c3e50;
+}
+.op-color {
+    background-color: #f39c12;
+    color: white;
+}
+
+/* Styling for the 'AC' key */
+.ac {
+    background-color: #e74c3c;
+    color: white;
+}
+
+/* Styling for the '=' key */
+.key-equal {
+    background-color: #2ecc71;
+    color: white;
+    grid-column: span 2; /* Spanning 2 columns */
+}
